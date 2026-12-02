@@ -97,14 +97,10 @@ Modelado de la dinámica del sistema en MATLAB/Simulink e implementación de con
 
 ---
 
-## 📚 Formación, Idiomas y Distinciones
+## 📚 Formación y Distinciones
 
 🎓 **Ingeniería Electrónica** — Universidad Nacional de Córdoba (UNC – FCEFyN) *(2022 – Actualidad, cursando 5.º año · Promedio: 7.85/10)*  
 🏫 **Bachiller en Ciencias Naturales** — Instituto Nuestra Señora del Carmen *(2016 – 2021 · Abanderada Nacional)*
-
-🌍 **Idiomas:**
-- Español (Nativo)
-- Inglés Avanzado — **Cambridge FCE (B2)**
 
 🏆 **Distinciones y Méritos:**
 - **Grupo Techint — Programa Jóvenes Profesionales (JP):** Pre-selección superada en proceso competitivo.
@@ -113,12 +109,20 @@ Modelado de la dinámica del sistema en MATLAB/Simulink e implementación de con
 
 ---
 
-## 📊 Estadísticas de GitHub
+## 🎯 Enfoque Actual y Contacto
+
+- 🔭 **Trabajando en:** Integración de visión 3D industrial, celdas robotizadas (KUKA / Kawasaki) y diagnóstico de protocolos TCP/IP.
+- 🌱 **Profundizando en:** Firmware en C/C++ sobre microcontroladores ARM y ESP32, Linux aplicado y diseño de hardware/PCB.
+- 🤝 **Abierta a oportunidades:** Roles remotos (Full-Time / Part-Time) o proyectos en **Firmware, Sistemas Embebidos, Robótica, Visión 3D y Redes/Linux**.
+- 🌍 **Base e idiomas:** Córdoba, Argentina · Español (Nativo) e Inglés Avanzado (**Cambridge FCE B2**).
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=JuliPerezE&theme=dracula&locale=es&date_format=j%20M%5B%20Y%5D&card_width=830)](https://git.io/streak-stats)
+[![LinkedIn](https://img.shields.io/badge/-Conectemos%20en%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julieta-perez-echeverria-a155043a5)
+[![Email](https://img.shields.io/badge/-Escribime%20por%20Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:julieta.perez.echeverria@mi.unc.edu.ar)
 
-![Profile Views](https://komarev.com/ghpvc/?username=JuliPerezE&color=0A66C2)
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:36BCF7&height=100&section=footer" width="100%" alt="Footer Wave" />
 
 </div>
